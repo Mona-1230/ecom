@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# dotenv
+.env
+.env.local
+.env.*
+
+# OS files
+.DS_Store
+
+# Vite
+dist/
+
+# Misc
+.idea/
+.vscode/
